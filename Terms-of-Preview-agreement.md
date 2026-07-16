@@ -1,1 +1,1 @@
-[Terms of Preview agreement - Copilot for M365 EDU.pdf](https://github.com/user-attachments/files/16273951/Terms.of.Preview.agreement.-.Copilot.for.M365.EDU.pdf)
+Terms of Preview agreement - https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/MPSA
