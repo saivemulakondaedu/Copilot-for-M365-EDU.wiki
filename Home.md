@@ -1,1 +1,1 @@
-Welcome to the Copilot-for-M365-EDU wiki!
+Terms of Preview agreement - https://www.microsoft.com/licensing/terms/en-US/product/ForOnlineServices/MPSA
